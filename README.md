@@ -49,6 +49,12 @@ If you’re serious about growing on TikTok, you don’t just need views — you
 ├── background.js
 ├── banner.png
 ├── content.js
+├── icons
+│   ├── icon128.png
+│   ├── icon16.png
+│   ├── icon32.png
+│   ├── icon48.png
+│   └── icon800.png
 ├── manifest.json
 └── styles.css
 
